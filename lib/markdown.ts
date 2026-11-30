@@ -1,3 +1,5 @@
+import { load } from 'cheerio';
+import { isExternalWebsite } from './external-links';
 import fs from 'fs';
 import path from 'path';
 import matter from 'gray-matter';
@@ -64,7 +66,15 @@ export async function parseMarkdownFile(category: Category, slug: string) {
   const { data, content } = matter(fileContents);
 
   // 使用 marked 将 markdown 转换为 HTML
-  const htmlContent = await marked(content);
+  const rendered = await marked(content);
+  const document = load(`<div id="article-content">${rendered}</div>`);
+  document('a[href]').each((_, element) => {
+    const link = document(element);
+    if (isExternalWebsite(link.attr('href') ?? '')) {
+      link.attr('target', '_blank').attr('rel', 'noopener noreferrer');
+    }
+  });
+  const htmlContent = document('#article-content').html() ?? '';
 
   // 去除内容中的第一个 h1 标题（避免与页面标题重复）
   const contentWithoutTitle = htmlContent.replace(/^<h1[^>]*>.*?<\/h1>\s*/gi, '');

@@ -129,7 +129,7 @@ footer { margin-top: 44px; padding-top: 18px; border-top: 1px solid var(--line);
 <h2>订阅与恢复</h2><p>在相册右上角“更多”中进入会员页，可查看月付、年付方案，恢复有效购买或管理 Apple 订阅。订阅由 Apple 账户处理。</p>
 <h2>照片与档案</h2><p>照片识别和资料管理在本机完成。请保留相册原件，并将需要备份的档案导出。卸载 App 会删除本机档案。</p>
 <p>反馈问题时，请说明 App 版本、iOS 版本、操作步骤和出现的现象。</p>
-<footer><a href="/xiaotuanyuan/privacy">隐私政策</a> · <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">使用条款</a></footer>
+<footer><a href="/xiaotuanyuan/privacy">隐私政策</a> · <a target="_blank" rel="noopener noreferrer" href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">使用条款</a></footer>
 </main></body></html>`,
 } as const
 

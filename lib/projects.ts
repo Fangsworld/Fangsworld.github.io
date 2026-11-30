@@ -122,6 +122,7 @@ export const projects: Project[] = [
     icon: '/images/works/note-keyboard.png',
     category: '写作训练',
     name: '言界输入法',
+    publicUrl: 'https://keyboard.yuwenpingye.com/',
     subtitle: '日常中英混输键盘',
     platform: 'iPhone / macOS',
     color: '#4f5fa3',

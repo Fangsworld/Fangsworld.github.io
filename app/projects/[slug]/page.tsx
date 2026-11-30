@@ -1,3 +1,4 @@
+import { isExternalWebsite } from '@/lib/external-links';
 import { pageMetadata } from '@/lib/seo';
 import Link from 'next/link';
 import Image from 'next/image';
@@ -41,18 +42,18 @@ export default async function ProjectPage({ params }: Props) {
           {project.features.map((feature) => <li key={feature}>{feature}</li>)}
         </ul>
         {project.publicUrl ? (
-          <p className={styles.related}><a href={project.publicUrl}>打开网站</a></p>
+          <p className={styles.related}><a href={project.publicUrl} target="_blank" rel="noopener noreferrer">打开网站</a></p>
         ) : (
           <p className={styles.availability}>暂无公开体验入口。</p>
         )}
         {process.env.NODE_ENV === 'development' && project.localUrl && (
           <p className={styles.localPreview}>
-            <a href={project.localUrl}>本机预览</a> · 需先启动本机服务
+            <a href={project.localUrl} target="_blank" rel="noopener noreferrer">本机预览</a> · 需先启动本机服务
           </p>
         )}
         {project.links && (
           <div className={styles.related}>
-            {project.links.map(({ label, href }) => <Link href={href} key={href}>{label}</Link>)}
+            {project.links.map(({ label, href }) => <Link href={href} key={href} target={isExternalWebsite(href) ? '_blank' : undefined} rel={isExternalWebsite(href) ? 'noopener noreferrer' : undefined}>{label}</Link>)}
           </div>
         )}
       </article>

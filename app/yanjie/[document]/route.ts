@@ -11,7 +11,7 @@ const pages = {
 <h2>购买与恢复</h2><p>点击页面右上角 VIP 打开「言界进阶」。月付与年付权益相同，实际价格、期限以 Apple 商品和确认页为准；当前无计时试用。购买后若权益未更新，确认使用购买时的 Apple 账户并点「恢复购买」。</p>
 <h2>取消订阅</h2><p>在言界进阶中点「管理或取消订阅」，也可打开 iPhone「设置 → Apple 账户 → 订阅」。关闭续费后，已付款期限内权益继续有效。到期后仍可查看、导出和删除已保存训练记录；基础输入、现有知识卡和本人资料管理保持免费。本订阅不包含 Mac 权益。</p>
 <h2>备份与反馈</h2><p>资料和训练记录保存在本机，请在删除 App 或换机前导出并核对备份。恢复购买不会同步本地资料。技术支持邮箱：<a href="mailto:liaofang415@gmail.com">liaofang415@gmail.com</a>。请提供 App 版本、iOS 版本及复现步骤，不要发送密码、验证码或敏感正文。</p>
-<p><a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Apple 标准使用条款</a></p>` },
+<p><a target="_blank" rel="noopener noreferrer" href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Apple 标准使用条款</a></p>` },
 } as const
 
 const englishPages = {
@@ -26,7 +26,7 @@ const englishPages = {
 <h2>Purchase and restore</h2><p>Tap VIP on a root page to open Yanjie Advance. Monthly and yearly plans have the same features; the actual price and term appear in the app and Apple's confirmation. There is no timed trial. If purchased access has not updated, check that you are using the same Apple purchasing account and tap Restore purchases.</p>
 <h2>Cancel a subscription</h2><p>Tap Manage or cancel subscription in Yanjie Advance, or open iPhone Settings → Apple Account → Subscriptions. Turning off renewal leaves access available until the paid term ends. After expiry you can still read, export and delete saved practice records. Basic typing, existing learning cards and personal note management remain free. The separate Mac app is not included.</p>
 <h2>Backups and feedback</h2><p>Notes and practice records stay on your device. Export and verify backups before deleting the app or changing devices. Purchase restoration does not sync local data. Contact <a href="mailto:liaofang415@gmail.com">liaofang415@gmail.com</a> with your app version, iOS version and steps to reproduce the issue. Do not send passwords, verification codes or sensitive text.</p>
-<p><a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Apple standard terms of use</a></p>` },
+<p><a target="_blank" rel="noopener noreferrer" href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Apple standard terms of use</a></p>` },
 } as const
 
 export const dynamic = 'force-dynamic'

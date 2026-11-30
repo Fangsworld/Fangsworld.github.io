@@ -63,7 +63,7 @@ footer { margin-top: 44px; padding-top: 18px; border-top: 1px solid var(--line);
 <h2>Membership and purchases</h2><p>Open the membership screen from the More menu in the photo library to view monthly and yearly plans, restore an active purchase or manage your Apple subscription. Purchases are handled by your Apple account.</p>
 <h2>Photos and documents</h2><p>Photo analysis, text recognition and document storage run on your device. Keep your original photos and export documents you want to back up. Deleting the app removes its local archive.</p>
 <p>When reporting a problem, include the app version, iOS version, what you did and what happened.</p>
-<footer><a href="/xiaotuanyuan/en/privacy">Privacy Policy</a> · <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Terms of Use</a> · <a href="/xiaotuanyuan/support">简体中文</a></footer>
+<footer><a href="/xiaotuanyuan/en/privacy">Privacy Policy</a> · <a target="_blank" rel="noopener noreferrer" href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Terms of Use</a> · <a href="/xiaotuanyuan/support">简体中文</a></footer>
 </main></body></html>`,
 } as const
 
