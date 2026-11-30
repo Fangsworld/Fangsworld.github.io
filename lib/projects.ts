@@ -99,6 +99,7 @@ export const projects: Project[] = [
     links: [
       { label: '技术支持', href: '/life-story/support' },
       { label: '隐私政策', href: '/life-story/privacy' },
+      { label: '粤ICP备2026184450号-2A', href: 'https://beian.miit.gov.cn/' },
     ],
   },
   {

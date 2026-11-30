@@ -52,7 +52,7 @@ export async function GET(
 <main>
 <header><p class="brand">人生故事</p><h1>${title}</h1></header>
 ${body}
-<footer><a href="/projects/life-story">产品介绍</a> · <a href="/life-story/${other}">${pages[other].title}</a></footer>
+<footer><a href="/projects/life-story">产品介绍</a> · <a href="/life-story/${other}">${pages[other].title}</a> · <a href="https://beian.miit.gov.cn/">粤ICP备2026184450号-2A</a></footer>
 </main>
 </body>
 </html>`
