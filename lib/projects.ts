@@ -148,18 +148,6 @@ export const projects: Project[] = [
     features: ['用带稿、跟读、半脱稿、脱稿四个阶段逐步减少提示。', '保留练习录音，使用设备端语音识别比较录音与原文。'],
   },
   {
-    slug: 'encounter',
-    icon: '/images/works/shuxia.png',
-    category: '英语学习',
-    name: '树下',
-    subtitle: '读见英语之美',
-    platform: 'iPhone / iPad',
-    color: '#a33f68',
-    description: '树下，读见英语之美。在双语短文中积累词汇、句子和语感。',
-    overview: '从一篇感兴趣的英文短文开始，读原文、听朗读，再看译文和写法赏析。树下把词汇与句子放回具体语境，用收藏、慢速跟读和个人回应，让阅读成为日常积累。',
-    features: ['按心情浏览双语短文，查看译文与写法赏析。', '听系统朗读、慢速跟读，收藏喜欢的句子。', '写下自己的回应，随时回到美句库继续阅读。'],
-  },
-  {
     slug: 'milo',
     category: '个人管理',
     name: '一念 · One Thought',
