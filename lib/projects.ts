@@ -173,12 +173,13 @@ export const projects: Project[] = [
   {
     slug: 'pocket-cinema',
     icon: '/images/works/pocket-cinema.png',
-    category: '写作训练',
+    category: '信息分析',
     name: '脑洞片场',
-    subtitle: '故事点子的分镜实验',
+    subtitle: '营销内容的分镜与短片实验',
     platform: 'iPhone',
     color: '#8d3e76',
-    description: '把一个简短的故事点子变成一支 60 秒分镜短片。',
+    description: '把故事点子变成分镜短片，探索营销内容的创作与表达。',
+    overview: '脑洞片场将作为内容营销系统的一部分，探索从故事点子到分镜短片的创作流程。当前支持编辑六个分镜字幕、在设备上生成 60 秒视频、保存草稿和分享；与营销系统的整合是后续方向。',
     features: ['从预设故事类型开始，编辑六个分镜的字幕。', '在设备上生成视频，保存草稿并通过系统分享。'],
   },
   {
@@ -195,12 +196,13 @@ export const projects: Project[] = [
   {
     slug: 'maze-quant',
     icon: '/images/works/maze-quant.png',
-    category: '信息分析',
+    category: '学术研究',
     name: '迷宫量化',
-    subtitle: '市场研究与策略复盘',
+    subtitle: '金融市场与量化研究',
     platform: 'Web / iPhone / macOS',
     color: '#197363',
-    description: '用于整理市场资料、研究交易策略和复盘的工具。',
+    description: '围绕金融市场整理资料、研究策略与历史数据，持续积累研究记录。',
+    overview: '迷宫量化现阶段以金融市场研究为主，整理市场信息、财报与研究报告，结合历史数据探索策略并记录研究过程。后续按研究需要逐步完善工具。',
     features: ['集中查看市场信息、财报与研究报告。', '用历史数据回测策略，整理研究与决策记录。'],
   },
   {
