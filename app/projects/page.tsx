@@ -6,7 +6,7 @@ import Link from 'next/link';
 import articleCard from '@/components/articles/ArticleCard.module.css';
 import { projectCategories, projects, type Project } from '@/lib/projects';
 import styles from './projects.module.css';
-import { socialAccounts, socialAccountsUpdatedAt, type SocialAccount } from '@/lib/social-accounts';
+import { socialAccounts, type SocialAccount } from '@/lib/social-accounts';
 
 const dailyCategories: Project['category'][] = ['个人管理', '英语学习', '写作训练'];
 const categories = ['日常应用', ...projectCategories.filter(category => !dailyCategories.includes(category)), '内容传播'];
@@ -36,14 +36,13 @@ export default function ProjectsPage() {
             <h2>{category}</h2>
             <span>{String(categoryCount(category)).padStart(2, '0')}</span>
           </div>
-          <div className={`articles-grid ${styles.worksGrid}`}>
+          <div className={category === '内容传播' ? styles.socialDirectory : `articles-grid ${styles.worksGrid}`}>
             {category === '内容传播'
               ? socialAccounts.map(account => <SocialCard key={account.platform} account={account} />)
               : projects.filter(p => matchesCategory(p, category)).sort((a, b) => category === '日常应用'
                 ? dailyCategories.indexOf(a.category) - dailyCategories.indexOf(b.category)
                 : 0).map(project => <ProjectCard key={project.slug} project={project} />)}
           </div>
-          {category === '内容传播' && <p className={styles.snapshotNote}>主页资料与粉丝数更新于 {socialAccountsUpdatedAt}</p>}
         </section>
       ))}
     </div>
@@ -73,19 +72,16 @@ function ProjectCard({ project }: { project: Project }) {
 
 function SocialCard({ account }: { account: SocialAccount }) {
   return (
-    <a className={`article-card ${articleCard.root} ${styles.projectCard}`} href={account.url} target="_blank" rel="noopener noreferrer">
-      <div className={styles.cardHeader}>
-        <Image className={styles.socialLogo} src={account.logo} width={40} height={40} alt="" />
-        <div className={styles.cardIdentity}>
-          <h3 className="article-title">{account.name}</h3>
-          <p className={styles.cardSubtitle}>{account.platform}</p>
+    <a className={styles.socialEntry} href={account.url} target="_blank" rel="noopener noreferrer" aria-label={`在新标签页访问${account.platform}上的${account.name}`}>
+      <Image className={styles.socialLogo} src={account.logo} width={36} height={36} alt="" />
+      <div className={styles.socialContent}>
+        <div className={styles.socialIdentity}>
+          <h3>{account.platform}</h3>
+          <span>{account.name}</span>
         </div>
+        <p>{account.description}</p>
       </div>
-      <p className="article-excerpt">{account.description}</p>
-      <div className="article-footer">
-        <span>{account.followers.toLocaleString()} {account.followerLabel ?? '粉丝'}</span>
-        <span>访问主页 ↗</span>
-      </div>
+      <span className={styles.socialArrow} aria-hidden="true">↗</span>
     </a>
   );
 }
