@@ -39,7 +39,9 @@ export default function ProjectsPage() {
           <div className={`articles-grid ${styles.worksGrid}`}>
             {category === '内容传播'
               ? socialAccounts.map(account => <SocialCard key={account.platform} account={account} />)
-              : projects.filter(p => matchesCategory(p, category)).map(project => <ProjectCard key={project.slug} project={project} />)}
+              : projects.filter(p => matchesCategory(p, category)).sort((a, b) => category === '日常应用'
+                ? dailyCategories.indexOf(a.category) - dailyCategories.indexOf(b.category)
+                : 0).map(project => <ProjectCard key={project.slug} project={project} />)}
           </div>
           {category === '内容传播' && <p className={styles.snapshotNote}>主页资料与粉丝数更新于 {socialAccountsUpdatedAt}</p>}
         </section>
