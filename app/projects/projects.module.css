@@ -150,3 +150,17 @@
 
 .socialLogo { width: 40px; height: 40px; padding: 4px; object-fit: contain; border-radius: 8px; flex-shrink: 0; }
 .snapshotNote { margin-top: 12px; font-size: .72rem; color: var(--color-text-muted); }
+
+.categoryBadge {
+  flex-shrink: 0;
+  margin-left: auto;
+  padding: 3px 6px;
+  border: 1px solid var(--color-border);
+  border-radius: 5px;
+  background: transparent;
+  color: var(--color-text-secondary);
+  font-size: .62rem;
+  font-weight: 500;
+  line-height: 1.4;
+  white-space: nowrap;
+}

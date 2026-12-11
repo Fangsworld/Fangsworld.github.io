@@ -8,8 +8,12 @@ import { projectCategories, projects, type Project } from '@/lib/projects';
 import styles from './projects.module.css';
 import { socialAccounts, socialAccountsUpdatedAt, type SocialAccount } from '@/lib/social-accounts';
 
-const categories = [...projectCategories, '内容传播'];
-const categoryCount = (category: string) => category === '内容传播' ? socialAccounts.length : projects.filter(p => p.category === category).length;
+const dailyCategories: Project['category'][] = ['个人管理', '英语学习', '写作训练'];
+const categories = ['日常应用', ...projectCategories.filter(category => !dailyCategories.includes(category)), '内容传播'];
+const matchesCategory = (project: Project, category: string) => category === '日常应用'
+  ? dailyCategories.includes(project.category)
+  : project.category === category;
+const categoryCount = (category: string) => category === '内容传播' ? socialAccounts.length : projects.filter(p => matchesCategory(p, category)).length;
 
 export const metadata = pageMetadata('作品', WORKS_DESCRIPTION, '/projects');
 
@@ -35,7 +39,7 @@ export default function ProjectsPage() {
           <div className={`articles-grid ${styles.worksGrid}`}>
             {category === '内容传播'
               ? socialAccounts.map(account => <SocialCard key={account.platform} account={account} />)
-              : projects.filter(p => p.category === category).map(project => <ProjectCard key={project.slug} project={project} />)}
+              : projects.filter(p => matchesCategory(p, category)).map(project => <ProjectCard key={project.slug} project={project} />)}
           </div>
           {category === '内容传播' && <p className={styles.snapshotNote}>主页资料与粉丝数更新于 {socialAccountsUpdatedAt}</p>}
         </section>
@@ -53,6 +57,9 @@ function ProjectCard({ project }: { project: Project }) {
           <h3 className="article-title">{project.name}</h3>
           <p className={styles.cardSubtitle}>{project.subtitle}</p>
         </div>
+        {dailyCategories.includes(project.category) && (
+          <span className={styles.categoryBadge}>{project.category}</span>
+        )}
       </div>
       <p className="article-excerpt">{project.description}</p>
       <div className={`article-footer ${styles.platformTags}`}>
