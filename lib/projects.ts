@@ -149,14 +149,14 @@ export const projects: Project[] = [
   },
   {
     slug: 'milo',
-    category: '个人管理',
+    category: '学术研究',
     name: '一念 · One Thought',
-    subtitle: '跨设备 AI 对话工作区',
+    subtitle: '面向科研的 AI 对话工作区',
     icon: '/images/works/one-thought-boatman.png',
     platform: 'iPhone / macOS / Web',
     color: '#293f65',
-    description: '从一个念头开始，在 iPhone、Mac 和 Web 之间继续问答、写作与研究。',
-    overview: '一念把日常问答、写作和联网研究放进一个对话工作区。连接个人服务后，可以在 iPhone、Mac 和 Web 之间继续同一段对话，保留历史、来源和执行过程。当前处于三端内测阶段。',
+    description: '从一个研究问题开始，借助 AI 梳理资料、追问与写作，在手机、Mac 和网页之间延续研究思路。',
+    overview: '一念将以科研为长期方向，把问题探索、资料梳理、联网研究与写作组织在同一个 AI 对话工作区。连接个人服务后，可以在 iPhone、Mac 和 Web 之间继续同一段对话，保留历史、来源和执行过程，围绕已有材料持续追问。当前处于三端内测阶段。',
     features: ['按任务选择直接回答或联网研究，查看来源与执行过程。', '通过个人共享服务，在 iPhone、Mac 和 Web 之间继续对话。', '搜索历史记录，管理偏好与记忆，从已有思路继续追问。'],
   },
   {
