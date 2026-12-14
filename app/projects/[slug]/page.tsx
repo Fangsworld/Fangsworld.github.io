@@ -9,6 +9,7 @@ import styles from '../projects.module.css';
 import { LiantuleDetail } from '@/components/projects/LiantuleDetail';
 import { YanjieKeyboardDetail } from '@/components/projects/YanjieKeyboardDetail';
 import { ShannianDetail } from '@/components/projects/ShannianDetail';
+import { EditorialProductDetail } from '@/components/projects/EditorialProductDetail';
 
 type Props = { params: Promise<{ slug: string }> };
 
@@ -33,7 +34,7 @@ export default async function ProjectPage({ params }: Props) {
   return (
     <div className={styles.page}>
       <BackButton className={styles.backLink} fallback="/projects" label="返回作品" />
-      {project.slug === 'liantule' ? <LiantuleDetail project={project} /> : project.slug === 'note-keyboard' ? <YanjieKeyboardDetail project={project} /> : project.slug === 'shannian' ? <ShannianDetail project={project} /> : (
+      {project.slug === 'liantule' ? <LiantuleDetail project={project} /> : project.slug === 'note-keyboard' ? <YanjieKeyboardDetail project={project} /> : project.slug === 'shannian' ? <ShannianDetail project={project} /> : ['maze-english', 'yanjie'].includes(project.slug) ? <EditorialProductDetail project={project} /> : (
       <article className={styles.detail}>
         <header className={styles.heading}>
           {project.icon && <Image className={styles.detailIcon} src={project.icon} width={80} height={80} alt="" />}

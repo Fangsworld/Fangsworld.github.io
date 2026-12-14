@@ -48,3 +48,18 @@
   .portraitGallery figure:last-child { grid-column: auto; }
   .portraitGallery figure:last-child .screenshotLink { height: clamp(240px, 62vw, 360px); aspect-ratio: auto; }
 }
+.heroImage > a { display: block; }
+.heroImage > a > img { display: block; width: 100%; height: auto; border: 1px solid var(--color-border); border-radius: 14px; }
+.landscapeHero { grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr); gap: 36px; }
+.landscapeGallery { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.landscapeGallery .screenshotLink { height: auto; aspect-ratio: 1.53; padding: 8px; }
+.landscapeGallery figure:last-child { grid-column: 1 / -1; max-width: 700px; }
+.webEntry { margin-bottom: 28px; }
+.webEntry h3 { margin: 0; font-size: .9rem; font-weight: 550; }
+@media (max-width: 640px) {
+  .landscapeHero { grid-template-columns: 1fr; }
+  .landscapeHero .heroImage { width: 100%; max-width: none; }
+  .landscapeGallery { grid-template-columns: 1fr; }
+  .landscapeGallery figure:last-child { grid-column: auto; }
+  .landscapeGallery figure:last-child .screenshotLink { height: auto; aspect-ratio: 1.53; }
+}
