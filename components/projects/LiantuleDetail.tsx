@@ -1,6 +1,6 @@
 import Image from 'next/image';
 import type { Project } from '@/lib/projects';
-import styles from './LiantuleDetail.module.css';
+import styles from './ProductShowcase.module.css';
 
 const features = [
   { title: '从今天的生活聊起', text: '工作累不累、最近看了什么、周末想去哪里。和 Alex 随便聊，不必先准备一段英语。' },
