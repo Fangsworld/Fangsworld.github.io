@@ -10,9 +10,9 @@ const features = [
 ];
 
 const screenshots = [
-  { src: '/images/works/liantule/conversation.jpg', width: 590, height: 1280, title: 'iPhone · 日常对话', text: '从自己的经历开始，听回复、继续追问。', alt: '练吐了 iPhone 对话界面，用户与 Alex 讨论下班后如何放松' },
-  { src: '/images/works/liantule/material-practice.jpg', width: 590, height: 1280, title: 'iPhone · 材料带练', text: '选好范围和节奏，跟 Alex 一起练。', alt: '练吐了材料学习界面，可选择片段、背诵方式和每天练习时长' },
-  { src: '/images/works/liantule/web-conversation.jpg', width: 1200, height: 900, title: 'Web · 浏览器陪练', text: '在电脑上开口，查看对话文字和语音回复。', alt: '练吐了 Web 语音陪练界面，展示与 Alex 的多轮示例对话' },
+  { src: '/images/works/liantule/conversation.jpg', width: 590, height: 1280, title: 'iPhone · 日常对话', text: '从自己的经历开始，听回复、继续追问。', alt: '好好练 iPhone 对话界面，用户与 Alex 讨论下班后如何放松' },
+  { src: '/images/works/liantule/material-practice.jpg', width: 590, height: 1280, title: 'iPhone · 材料带练', text: '选好范围和节奏，跟 Alex 一起练。', alt: '好好练材料学习界面，可选择片段、背诵方式和每天练习时长' },
+  { src: '/images/works/liantule/web-conversation.jpg', width: 1200, height: 900, title: 'Web · 浏览器陪练', text: '在电脑上开口，查看对话文字和语音回复。', alt: '好好练 Web 语音陪练界面，展示与 Alex 的多轮示例对话' },
 ];
 
 export function LiantuleDetail({ project }: { project: Project }) {
@@ -27,18 +27,18 @@ export function LiantuleDetail({ project }: { project: Project }) {
           <h2 className={styles.promise}>把想说的话，用英语聊出来。</h2>
           <p className={styles.summary}>学过英语，开口却还是卡住？和 Alex 从生活聊起。不会说时用中文问，得到帮助后继续聊；想练熟一段内容，也可以带上自己的材料。</p>
           <div className={styles.tags}><span>iPhone</span><span>Web</span><span>开发测试中</span></div>
-          <nav className={styles.sectionLinks} aria-label="练吐了页面导航">
+          <nav className={styles.sectionLinks} aria-label="好好练页面导航">
             <a href="#liantule-features">功能介绍 ↓</a><a href="#liantule-screenshots">界面截图 ↓</a><a href="#liantule-downloads">下载与体验 ↓</a>
           </nav>
           <p className={styles.note}>当前尚未公开上线，语音识别、接话体验与设备适配仍在持续打磨。</p>
         </header>
         <figure className={styles.demo}>
-          <video controls playsInline preload="none" poster="/images/works/liantule/video-poster.jpg" width={1080} height={1920} aria-label="练吐了产品介绍视频，约 44 秒">
+          <video controls playsInline preload="none" poster="/images/works/liantule/video-poster.jpg" width={1080} height={1920} aria-label="好好练产品介绍视频，约 44 秒">
             <source src="/media/liantule/product-demo.mp4" type="video/mp4" />
             <track kind="captions" src="/media/liantule/product-demo.en.vtt" srcLang="en" label="English" />
             你的浏览器暂不支持视频播放。<a href="/media/liantule/product-demo.mp4" target="_blank" rel="noopener noreferrer">打开介绍视频</a>
           </video>
-          <figcaption>44 秒了解练吐了 · 点击播放</figcaption>
+          <figcaption>44 秒了解好好练 · 点击播放</figcaption>
         </figure>
       </div>
 
