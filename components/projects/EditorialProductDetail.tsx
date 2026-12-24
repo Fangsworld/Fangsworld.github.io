@@ -7,7 +7,7 @@ const products = {
   'maze-english': {
     subtitle: '阅读、词汇与原声跟读',
     promise: '用感兴趣的内容，把英语学进去。',
-    summary: '读一篇想读的文章，听一段想听的访谈。遇到生词就在原文里查，想记住就加入词库；想练听说，就跟着原声一句句练。',
+    summary: '读英文遇到难句，可以请 Mac 版 AI 助手结合原文讲解，再跟着原声逐句练习。讲解功能尚在测试，需先下载本地模型。',
     tags: ['Web', 'iPhone', 'macOS'],
     note: '网页版可直接访问；iPhone 和 Mac 客户端仍在持续迭代，两端功能可能有所不同。',
     features: [
@@ -27,7 +27,7 @@ const products = {
   yanjie: {
     subtitle: '个人文风与写作工作台',
     promise: '把素材、思考和自己的表达，放进写作里。',
-    summary: '从一篇文章开始，在同一个工作区编辑、预览、查看素材和对照修改。把自己的写作原则留在手边，让工具跟着你的创作方式走。',
+    summary: '把写作原则和喜欢的范例放在手边。让 AI 提出修改建议，对照原文逐处取舍，保留自己的语气。',
     tags: ['macOS', '开发迭代中'],
     note: '当前展示 Mac 版本。写作助手等模型功能需要配置可用服务，建议和修改由你决定是否采用。',
     features: [
@@ -67,7 +67,10 @@ export function EditorialProductDetail({ project }: { project: Project }) {
       <section id={`${prefix}-screenshots`} className={styles.section} aria-labelledby={`${prefix}-screenshots-title`}><h2 id={`${prefix}-screenshots-title`}>看看实际界面</h2><div className={`${styles.screenshots} ${isWriting ? styles.landscapeGallery : ''}`}>{content.shots.map(({ file, width, height, title, text, alt }) => <figure key={file}><a href={`/images/works/${content.folder}/${file}`} target="_blank" rel="noopener noreferrer" className={styles.screenshotLink} aria-label={`查看大图：${title}（新标签页）`}><Image src={`/images/works/${content.folder}/${file}`} width={width} height={height} alt={alt} sizes="(max-width: 640px) 90vw, 50vw" /></a><figcaption><h3>{title}</h3><p>{text}</p></figcaption></figure>)}</div><p className={styles.note}>{isWriting ? '截图使用本人已公开文章《如何学习写作？》，未展示未发布草稿；素材台展示未关联卡片时的界面。' : '截图展示示例学习材料与查词界面，Mac 内容列表为局部截图。不同平台和版本的界面细节可能有所不同。'}点击图片可在新标签页查看大图。</p></section>
       <section id={`${prefix}-downloads`} className={styles.section} aria-labelledby={`${prefix}-downloads-title`}><h2 id={`${prefix}-downloads-title`}>下载与体验</h2>
         {!isWriting && <div className={styles.webEntry}><h3>Web 版</h3><a className={styles.downloadLink} href={project.publicUrl} target="_blank" rel="noopener noreferrer">打开迷宫英语网页版 ↗</a></div>}
-        <div className={styles.downloads}>{(isWriting ? ['Mac 下载'] : ['iPhone 下载', 'Mac 下载']).map(label => <div className={styles.download} key={label}><h3>{label}</h3><div className={styles.emptyLink} role="img" aria-label={`${label}链接暂未提供`} /><p className={styles.note}>下载链接准备中。</p></div>)}</div>
+        <div className={styles.downloads}>
+          {!isWriting && <div className={styles.download}><h3>iPhone 下载</h3><a className={styles.downloadLink} href="https://apps.apple.com/us/app/id6793033100" target="_blank" rel="noopener noreferrer">App Store（美国）↗</a></div>}
+          <div className={styles.download}><h3>Mac 下载</h3><div className={styles.emptyLink} role="img" aria-label="Mac 下载链接暂未提供" /><p className={styles.note}>下载链接准备中。</p></div>
+        </div>
       </section>
     </article>
   );

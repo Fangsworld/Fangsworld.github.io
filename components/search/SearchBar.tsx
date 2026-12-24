@@ -8,12 +8,15 @@ import { ArticleMetadata, CATEGORY_NAMES, type Category } from '@/types/article'
 import Link from 'next/link';
 import { useRouter } from 'next/navigation';
 
+import { englishText } from '@/lib/english';
+
 interface SearchBarProps {
+  english?: boolean;
   placeholder?: string;
   onNavigate?: () => void;
 }
 
-export function SearchBar({ placeholder = '搜索文章...', onNavigate }: SearchBarProps) {
+export function SearchBar({ english, placeholder = '搜索文章...', onNavigate }: SearchBarProps) {
   const [query, setQuery] = useState('');
   const [debouncedQuery, setDebouncedQuery] = useState('');
   const [activeIndex, setActiveIndex] = useState(-1);
@@ -55,13 +58,15 @@ export function SearchBar({ placeholder = '搜索文章...', onNavigate }: Searc
 
   const results = useMemo(() => {
     if (!debouncedQuery) return [];
-    return allArticles.filter(article =>
+    return allArticles.map(article => english ? {
+      ...article, title: englishText(article.title), excerpt: englishText(article.excerpt), tags: article.tags.map(englishText)
+    } : article).filter(article =>
       article.title.toLowerCase().includes(debouncedQuery) ||
       article.excerpt.toLowerCase().includes(debouncedQuery) ||
       article.tags.some(tag => tag.toLowerCase().includes(debouncedQuery)) ||
       article.category.toLowerCase().includes(debouncedQuery)
     ).slice(0, 8);
-  }, [allArticles, debouncedQuery]);
+  }, [allArticles, debouncedQuery, english]);
 
   // 点击外部关闭搜索结果
   useEffect(() => {

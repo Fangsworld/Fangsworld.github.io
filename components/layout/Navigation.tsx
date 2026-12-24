@@ -8,6 +8,8 @@ import { ESSAY_CATEGORIES } from '@/types/article';
 import styles from './Navigation.module.css';
 import { SearchBar } from '@/components/search/SearchBar';
 
+import { LanguageSwitch } from './LanguageSwitch';
+
 interface NavItem {
   href: string;
   label: string;
@@ -23,6 +25,7 @@ const navItems: NavItem[] = [
 ];
 
 export function Navigation() {
+  const [english, setEnglish] = useState(false);
   const pathname = usePathname();
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
 
@@ -63,8 +66,9 @@ export function Navigation() {
             </div>
 
             <div className="nav-actions">
-              <SearchBar placeholder="搜索..." />
+              <SearchBar english={english} placeholder="搜索..." />
             </div>
+            <LanguageSwitch english={english} onChange={setEnglish} />
             <button
               className="mobile-menu-btn"
               onClick={() => setMobileMenuOpen(open => !open)}
@@ -80,7 +84,7 @@ export function Navigation() {
 
       <div id="mobile-navigation" inert={!mobileMenuOpen} className={`${styles.root} mobile-menu ${mobileMenuOpen ? 'active' : ''}`}>
         <div className="mobile-menu-content">
-          <SearchBar placeholder="搜索文章..." onNavigate={() => setMobileMenuOpen(false)} />
+          <SearchBar english={english} placeholder="搜索文章..." onNavigate={() => setMobileMenuOpen(false)} />
           {navItems.map((item) => (
             <Link
               key={item.key}

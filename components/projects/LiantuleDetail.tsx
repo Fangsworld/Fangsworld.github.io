@@ -25,7 +25,7 @@ export function LiantuleDetail({ project }: { project: Project }) {
             <div><h1>{project.name}</h1><p>AI 日常英语口语陪练</p></div>
           </div>
           <h2 className={styles.promise}>把想说的话，用英语聊出来。</h2>
-          <p className={styles.summary}>学过英语，开口却还是卡住？和 Alex 从生活聊起。不会说时用中文问，得到帮助后继续聊；想练熟一段内容，也可以带上自己的材料。</p>
+          <p className={styles.summary}>和 AI 口语教练 Alex 聊你感兴趣的话题。遇到不会说的地方，夹一句中文，Alex 会给出英文说法，再顺着话题聊下去。</p>
           <div className={styles.tags}><span>iPhone</span><span>Web</span><span>开发测试中</span></div>
           <nav className={styles.sectionLinks} aria-label="好好练页面导航">
             <a href="#liantule-features">功能介绍 ↓</a><a href="#liantule-screenshots">界面截图 ↓</a><a href="#liantule-downloads">下载与体验 ↓</a>
