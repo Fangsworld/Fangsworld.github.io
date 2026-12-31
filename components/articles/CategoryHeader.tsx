@@ -10,7 +10,7 @@ const CATEGORY_SUBTITLES: Record<Category, string> = {
   society: '社会心理、沟通与人际关系',
   science: '逻辑、数学与思维方法',
   health: '身心状态、精力与长期节奏',
-  essays: '社会观察、科学思考、身心健康与个人随笔',
+  essays: CATEGORY_DESCRIPTIONS.essays,
   products: CATEGORY_DESCRIPTIONS.products,
 };
 
