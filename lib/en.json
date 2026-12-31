@@ -912,7 +912,7 @@
   "集中查看市场信息、财报与研究报告。": "View market information, financial reports and research reports in one place.",
   "面向科研的 AI 对话工作区": "AI conversational workspace for scientific research",
   "项目素材台": "Project material desk",
-  "讲好用户故事，概率辅助决策": "Tell compelling user stories. Use probabilities to guide decisions.",
+  "讲好用户故事，复杂系统决策": "Tell compelling user stories, make decisions in complex systems",
   "首先，要解决动机问题。目标越艰难，动机应该越强烈，否则很难坚持下去。当然，我们假设大家目标很强烈，可是目标是否合理，是否可执行，也是值得考究和讨论的。": "First, we need to address the issue of motivation. The more difficult the goal, the stronger the motivation should be, otherwise it will be difficult to persist. Of course, we assume that everyone has strong goals, but whether the goals are reasonable and enforceable is also worthy of examination and discussion.",
   "首页": "Home",
   "香农的回答最简洁：信息 = 消除不确定性。一条信息有多少价值，取决于它消除了多少不确定性——你越不知道明天会不会下雨，“明天会下雨”就越值钱。香农给这个“价值”起了个名字，叫信息熵：H(X) = −Σ P(x) log₂ P(x)，越不确定的事，信息量越大。处理信息，本质是在“信噪比”上做文章：把信号从噪声里捞出来。": "Shannon’s answer is the most succinct: information = elimination of uncertainty. The value of a piece of information depends on how much uncertainty it eliminates - the less you know whether it will rain tomorrow, the more valuable \"it will rain tomorrow.\" Shannon gave this \"value\" a name, called information entropy: H(X) = −Σ P(x) log₂ P(x). The more uncertain something is, the greater the amount of information. The essence of processing information is to make a fuss about the \"signal-to-noise ratio\": extracting the signal from the noise.",
