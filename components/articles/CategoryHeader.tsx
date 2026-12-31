@@ -1,3 +1,4 @@
+import { CATEGORY_DESCRIPTIONS } from '@/lib/categories';
 import { Category } from '@/types/article';
 
 interface CategoryHeaderProps {
@@ -5,12 +6,12 @@ interface CategoryHeaderProps {
 }
 
 const CATEGORY_SUBTITLES: Record<Category, string> = {
-  ai: '人工智能工具、模型与协作实践',
+  ai: CATEGORY_DESCRIPTIONS.ai,
   society: '社会心理、沟通与人际关系',
   science: '逻辑、数学与思维方法',
   health: '身心状态、精力与长期节奏',
   essays: '社会观察、科学思考、身心健康与个人随笔',
-  products: '项目需求、工具与产品实践',
+  products: CATEGORY_DESCRIPTIONS.products,
 };
 
 export function CategoryHeader({ category }: CategoryHeaderProps) {
